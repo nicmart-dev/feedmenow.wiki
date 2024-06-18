@@ -15,7 +15,7 @@ You can have a look at the [user flow](https://github.com/nicmart-dev/feedmenow/
 
 ## UI
 
-[Style using Tailwind CSS framework](https://github.com/nicmart-dev/feedmenow/wiki/Style-using-Tailwind-CSS-framework)
+[Style using Tailwind UI](https://github.com/nicmart-dev/feedmenow/wiki/Style-using-Tailwind-UI)
 
 ## Localization
 
