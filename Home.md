@@ -1,7 +1,7 @@
 Welcome to the Feed Me Now! wiki!
 
 # User experience
-You can have a look at the [user flow](https://github.com/nicmart-dev/feedmenow/wiki/Sitemap-and-user-journey) with screenshots.
+You can have a look at the [user flow](https://github.com/nicmart-dev/feedmenow/wiki/Sitemap-and-user-journey).
 
 # Software Design Documents
 
