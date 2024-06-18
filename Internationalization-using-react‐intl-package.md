@@ -1,0 +1,1 @@
+We plan to make the app multilingual using [react-intl](https://www.npmjs.com/package/react-intl) package, and reusing [learnings from past project](https://github.com/nicmart-dev/linguistnow/wiki/Internationalization-using-react%E2%80%90intl-package).
