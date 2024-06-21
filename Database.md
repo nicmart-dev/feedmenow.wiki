@@ -3,7 +3,7 @@ We will use Airtable to store user data, leveraging an industry recognized low-c
 
 # GraphQL
 
-We should consider the benefits of baseql.com to create a GraphQL endpoint on top of Airtable. Feedback mention it can really simplify development. 
+We should consider the benefits of [baseql.com](https://www.baseql.com) to create a GraphQL endpoint on top of Airtable. Feedback mention it can really simplify development. 
 
 They have a free plan for up to 1000 requests per month. 
 
