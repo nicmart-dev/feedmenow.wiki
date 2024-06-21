@@ -5,20 +5,4 @@ You can have a look at the [user flow](https://github.com/nicmart-dev/feedmenow/
 
 # Software Design Documents
 
-## n8n workflows
-
-[n8n workflow](https://github.com/nicmart-dev/feedmenow/wiki/n8n-workflow)
-
-## Database
-
-[Database](https://github.com/nicmart-dev/feedmenow/wiki/Database)
-
-## UI
-
-[Style using Tailwind UI](https://github.com/nicmart-dev/feedmenow/wiki/Style-using-Tailwind-UI)
-
-## Localization
-
-[Internationalization using react‐intl package](https://github.com/nicmart-dev/feedmenow/wiki/Internationalization-using-react%E2%80%90intl-package)
-
-
+See side menu for pages for differerent areas like UI, i18n, etc. 
