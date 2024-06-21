@@ -115,3 +115,7 @@
 **Opportunity**
 * Some categories in the feed seem redundant and would be nice to give user option to remove them from feed
 * Great reviews on app store (4.7 by 12K users)
+
+## SideChef
+
+An [app](https://www.linkedin.com/feed/update/urn:li:activity:7208900133436968961/?commentUrn=urn%3Ali%3Acomment%3A(activity%3A7208900133436968961%2C7209057469677940736)&dashCommentUrn=urn%3Ali%3Afsd_comment%3A(7209057469677940736%2Curn%3Ali%3Aactivity%3A7208900133436968961)) being built by someone else also in s5 season, also recommending recipes based on ingredients.
