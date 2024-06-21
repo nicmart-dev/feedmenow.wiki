@@ -1,4 +1,4 @@
-We plan to use [Tailwind CSS](https://tailwindcss.com/docs) to reduce time creating a functional minimalist UI, reusing existing components whenever appropriate.
+Built on top of [Tailwind CSS](https://tailwindcss.com/docs), our app is fully compatible with shadcn/ui for super fast UI development.
 
 ### Reference
 
