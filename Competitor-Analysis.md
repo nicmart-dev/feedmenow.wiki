@@ -41,7 +41,7 @@
 **Opportunity**
 
 **Threat**
-* Negative reviews on app store
+* Negative reviews on app store (3.1 by 9 users)
 
 
 ***
@@ -75,6 +75,43 @@
 * Web app has glitchy responsive design (design breaks when page dimension shrinks)
 
 **Opportunities**
-* Great reviews on app store
+* Great reviews on app store (4.7 by 1.9K users)
 
 **Threats**
+
+
+
+***
+
+
+
+## Yummly
+**[Link to Landing Page](https://www.yummly.com/)**
+
+### Main Features
+* Web app & native app
+* Freemium
+* Customisable experience: user is asked to pick their cooking skill level, preferred cuisine type, allergies, etc
+* Meal planner: user can save recipes in a weekly calendar
+* Smart shopping list: user can pick a recipe and app creates a shopping list based on it
+<img width="1115" alt="Yummly" src="https://github.com/nicmart-dev/feedmenow/assets/64497082/a0add83d-17e8-4d4d-9326-e305669ecf30">
+* Linked to grocery stores: user can order ingredients on the shopping list directly from instacart
+<img width="1115" alt="Yummly order food" src="https://github.com/nicmart-dev/feedmenow/assets/64497082/2454b669-58e5-4692-b913-972caaec7a2a">
+* Recipe feed: user can browse recipes on app which shows ingredients, time needed, and calories
+
+### SWOT Analysis
+**Strength**
+* Clean, attractive UI with smooth microanimation
+* Diverse recipe options
+* Has active community of users who upload their recipes directly to Yummly
+* User can authenticate with Apple, Google, Facebook, and email
+* Easy to modify dietary preferences in user setting
+* Great personalised experience based on dietary preference (meal plan suggestion, recipe suggestion)
+
+**Weakness**
+* Overwhelming website with a lot of ads for Yummly hardware products (app is much cleaner)
+* Overwhelming app main feed which requires large amount of scrolling
+
+**Opportunity**
+* Some categories in the feed seem redundant and would be nice to give user option to remove them from feed
+* Great reviews on app store (4.7 by 12K users)
