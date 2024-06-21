@@ -1,0 +1,79 @@
+# Competitor Analysis
+
+
+
+## Eat With Crumb
+**[Link to Landing Page](https://www.eatwithcrumb.com/)**
+### Main Features
+* Not released yet
+* Voice recognition: user can say what ingredients they have and the app adds to list
+* Preference setting: number of guests, time to cook, type of cuisine
+* Finetune option: user can ask for a variation of the recipe if unhappy with result
+### SWOT Analysis
+* Unable to complete analysis since app is not yet released
+
+
+***
+
+
+## My Fridge Food
+**[Link to Landing Page](https://myfridgefood.com/)**
+
+### Main Features
+* Web app & native app
+* Pre-made ingredients list: user can pick ingredients from the "Quick Kitchen" or "Full Kitchen" lists
+* Missing ingredient: results show which ingredients are missing in potential recipes user can make
+* Time: results show how long each recipe would take to make
+* Bookmark: on the web app, user can sign in to save recipe to their collection (feature is unavailable in native app)
+* Decider: app suggests the recipe based on user's answers to their questionnaire
+* Tips: page dedicated to sharing cooking tips
+
+### SWOT Analysis
+**Strength**
+* Very quick site without any loading time
+
+**Weakness**
+* Very glitchy website (especially in smaller screen dimensions)
+* User cannot add their own ingredients if it is not on the pre-made list
+* User cannot easily find their ingredient from the long list (no option to filter or search)
+* Some recipes are ridiculous
+
+**Opportunity**
+
+**Threat**
+* Negative reviews on app store
+
+
+***
+
+
+## Super Cook
+**[Link to Landing Page](https://www.supercook.com/)**
+
+### Main Features
+* Web app & native app
+* Pre-made ingredients list: user can pick ingredients from the existing list
+* Links to recipe websites: after user picks ingredients, shows recipes from cooking websites
+* No incomplete recipe: only returns recipes based on ingredients user has
+* Live time result: potential results show up immediately as user selects ingredients
+* Shopping list: app version allows users to add items to shopping list, and returns potential ingredients
+* Multilingual: supports 26 languages **(Shows different recipes depending on language! See screenshot)**
+<img width="1133" alt="French" src="https://github.com/nicmart-dev/feedmenow/assets/64497082/dc85ae3e-73c6-4fae-8989-9a5146e1fab0">
+<img width="1131" alt="English" src="https://github.com/nicmart-dev/feedmenow/assets/64497082/195498b3-40d0-4fe2-ac9f-6070016b1972">
+
+### SWOT Analysis
+
+**Strength**
+* Very quick site without any loading time
+* Decent UX (clearly tells users how many ingredients and potential recipes they have) 
+
+**Weakness**
+* Inconsistent result based on language
+* Overwhelming design. Very long list of ingredients to choose from. Clunky and numerous filters.
+* Cannot add ingredients that are not on pre-existing list
+* Web app has glitchy responsive design (design breaks when page dimension shrinks)
+
+**Opportunities**
+* Great reviews on app store
+
+**Threats**
