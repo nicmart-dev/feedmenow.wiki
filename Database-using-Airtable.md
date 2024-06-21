@@ -1,5 +1,6 @@
 We will use Airtable to store user data, leveraging an industry recognized low-code cloud-based platform that has been growing in popularity lately in low-code space. Here is the [base](https://airtable.com/appH0gGHCWAg4uegJ/tblZryUnInq3oLtKE/viwqq3UrXUaN4RanT?blocks=hide) for this project.
 
+Why Airtable? Airtable is basically the de facto low-code database. 
 
 # GraphQL
 
