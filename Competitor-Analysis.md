@@ -56,7 +56,8 @@
 * Links to recipe websites: after user picks ingredients, shows recipes from cooking websites
 * No incomplete recipe: only returns recipes based on ingredients user has
 * Live time result: potential results show up immediately as user selects ingredients
-* Shopping list: app version allows users to add items to shopping list, and returns potential ingredients
+* Shopping list: on app version, user can add items to shopping list and see potential ingredients live time
+* Voice recognition: on app version, user can say what ingredients they have and the app adds to list
 * Multilingual: supports 26 languages **(Shows different recipes depending on language! See screenshot)**
 <img width="1133" alt="French" src="https://github.com/nicmart-dev/feedmenow/assets/64497082/dc85ae3e-73c6-4fae-8989-9a5146e1fab0">
 <img width="1131" alt="English" src="https://github.com/nicmart-dev/feedmenow/assets/64497082/195498b3-40d0-4fe2-ac9f-6070016b1972">
