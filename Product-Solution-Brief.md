@@ -54,7 +54,8 @@ We are focusing on limited personas:
 
 ## Nice to have
 * Tablet and desktop versions
-* Voice recognition (eg. Google assistant)
+* Voice dictation
+* Assistant Home automation integration (eg. Google, Siri)
 * Preference setting: number of guests, time to cook
   * Time I have to cook (Nice to have as we can hardcode in MVP)
   * Country (eg. Lebanese)
