@@ -47,18 +47,22 @@ We are focusing on limited personas:
 
 <img src="https://github.com/nicmart-dev/feedmenow/assets/10499747/9e6f39e6-3e78-41fd-a460-af3062ded97c" height="400">
 ## Must-have
+* Mobile version
 * User preference
   * Type of cuisine
 
 
 ## Nice to have
+* Tablet and desktop versions
+* Voice recognition (eg. Google assistant)
 * Preference setting: number of guests, time to cook
   * Time I have to cook (Nice to have as we can hardcode in MVP)
   * Country (eg. Lebanese)
+  * Measurement unit
 * Potential ingredients to add to pimp it up:
   * Nutrition options  
   * meal builder (carb, protein)
-* Measurement unit
+
 
 
 
