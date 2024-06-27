@@ -46,10 +46,13 @@ We are focusing on limited personas:
 # Features
 
 <img src="https://github.com/nicmart-dev/feedmenow/assets/10499747/9e6f39e6-3e78-41fd-a460-af3062ded97c" height="400">
+## Must-have
+* User preference
+  * Type of cuisine
 
 
 ## Nice to have
-* Preference setting: number of guests, time to cook, type of cuisine
+* Preference setting: number of guests, time to cook
   * Time I have to cook (Nice to have as we can hardcode in MVP)
   * Country (eg. Lebanese)
 * Potential ingredients to add to pimp it up:
@@ -57,9 +60,7 @@ We are focusing on limited personas:
   * meal builder (carb, protein)
 * Measurement unit
 
-## Must-have
 
-## Nice to have
 
 # Reference
 
