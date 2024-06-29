@@ -119,3 +119,6 @@
 ## SideChef
 
 An [app](https://www.linkedin.com/feed/update/urn:li:activity:7208900133436968961/?commentUrn=urn%3Ali%3Acomment%3A(activity%3A7208900133436968961%2C7209057469677940736)&dashCommentUrn=urn%3Ali%3Afsd_comment%3A(7209057469677940736%2Curn%3Ali%3Aactivity%3A7208900133436968961)) being built by someone else also in s5 season, also recommending recipes based on ingredients.
+
+## Swappy
+Having limited food in the fridge and don’t know what to cook? An [app](https://medium.com/@shukhingho/designing-a-mobile-app-for-a-cooking-enthusiast-with-a-diet-dilemma-b38541b9f621) helps you to find the alternative ingredients.
