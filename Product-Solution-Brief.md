@@ -50,6 +50,9 @@ We are focusing on limited personas:
 * Mobile version
 * User preference
   * Type of cuisine
+  * Servings
+  * Unit of measure
+* Save recipes (requires signing in)
 
 
 ## Nice to have
