@@ -6,4 +6,4 @@ This page documents user journey and sitemap, following a structure similar to [
 
 # Reference
 
-UI wireframe: https://github.com/nicmart-dev/feedmenow/wiki/UI-wireframe-prototype-using-balsamiq
+Low-Fi wireframe: https://github.com/nicmart-dev/feedmenow/wiki/UI-wireframe-prototype-using-balsamiq
