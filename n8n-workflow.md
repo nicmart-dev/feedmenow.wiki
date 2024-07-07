@@ -8,16 +8,12 @@ Set up n8n workflow by creating a project _Feed Me Now_
 
 # Git
 
+## Git set up
 Set up Git source control as a [single workflow instance](https://docs.n8n.io/source-control-environments/).
 
 <img width="351" alt="image" src="https://github.com/nicmart-dev/feedmenow/assets/10499747/ada54c08-3efa-4dc2-b914-dc32a49922aa">
 
-Pushed initial commit using: 
-
-<img width="149" alt="image" src="https://github.com/nicmart-dev/feedmenow/assets/10499747/253b13c8-4aca-4295-96ab-cfb0d446be96">
-
-
-This created three folders:
+Pushed initial commit. This created three folders:
 
 <img width="443" alt="image" src="https://github.com/nicmart-dev/feedmenow/assets/10499747/106e2c85-1f72-45f3-8c91-cfbfb74c7d2f">
 
@@ -26,3 +22,21 @@ Note: n8n [commits](https://docs.n8n.io/source-control-environments/using/push-p
 * Credential stubs (ID, name, type) After testing, sensitive information like API key does not get saved
 * Variable stubs (ID and name)
 * Projects
+
+# Reference
+
+## How to Git commit from n8n
+
+1. Click on Push option in context menu option in the workflow instance:
+
+<img width="130" alt="image" src="https://github.com/nicmart-dev/feedmenow/assets/10499747/6360caa8-e527-4751-a9e5-5d788756bc0c">
+
+Or using in menu bar:
+
+<img width="149" alt="image" src="https://github.com/nicmart-dev/feedmenow/assets/10499747/253b13c8-4aca-4295-96ab-cfb0d446be96">
+
+2. Select workflow, enter commit message, and click Commit and push:
+
+<img width="382" alt="image" src="https://github.com/nicmart-dev/feedmenow/assets/10499747/eb94378b-bbdc-46f2-90c4-2ab5b7ba1abe">
+
+3. Notice the changes show up as a new commit eg. https://github.com/nicmart-dev/feedmenow/commit/88a21fc8127bda7730b03a6ce980f4b366139cd8
