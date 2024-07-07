@@ -6,9 +6,8 @@ We will leverage [existing instance](https://github.com/nicmart-dev/linguistnow/
 
 Set up n8n workflow by creating a project _Feed Me Now_
 
-# Git
+# Git setup
 
-## Git set up
 Set up Git source control as a [single workflow instance](https://docs.n8n.io/source-control-environments/).
 
 <img width="351" alt="image" src="https://github.com/nicmart-dev/feedmenow/assets/10499747/ada54c08-3efa-4dc2-b914-dc32a49922aa">
