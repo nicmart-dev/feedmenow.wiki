@@ -3,6 +3,8 @@ Built on top of [Tailwind CSS](https://tailwindcss.com/docs), our app is fully c
 
 # Software design
 
+## User Preferences page
+
 * Used Gemini to help create boilerplate code for User Preferences page using initial prompt https://g.co/gemini/share/0c05f73c4a9f
 * Using https://www.npmjs.com/package/react-select package for multi select control with great UX, which was used in a previous project https://github.com/nicmart-dev/bundletv
 
