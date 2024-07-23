@@ -1,5 +1,11 @@
 Built on top of [Tailwind CSS](https://tailwindcss.com/docs), our app is fully compatible with shadcn/ui for super fast UI development.
 
+
+# Software design
+
+Used Gemini to help create boilerplate code for User Preferences page using prompt https://g.co/gemini/share/0c05f73c4a9f
+
+
 # Resources & assets
 
 ## Icons
