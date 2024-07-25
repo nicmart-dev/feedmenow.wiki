@@ -20,5 +20,7 @@ To support custom user input (after all this page holds parameters then passed t
 
   <img alt="image" src="https://github.com/user-attachments/assets/705eb14a-0eb9-4f93-b3d0-21a9ea3e3bc3">
 
+_Note: API is free to use but "you must become a supporter if releasing publicly on an appstore"._
+
 ### (Future) Get more fields by API 
 Potentially could be extended to get list of diet types, etc. by using API https://spoonacular.com/food-api/console that uses free API key with max 150 calls/ day.
