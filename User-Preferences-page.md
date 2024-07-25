@@ -10,7 +10,8 @@ We are using https://www.npmjs.com/package/react-select package for multi select
 
 To support custom user input (after all this page holds parameters then passed to Gemini to recommend a recipe), we are using https://react-select.com/creatable
 
-We are Using https://www.npmjs.com/package/react-select package for multi select control with great UX, which was used in a previous project https://github.com/nicmart-dev/bundletv
+<img alt="image" src="https://github.com/user-attachments/assets/7e97a159-7186-41be-98b1-036f74f1f528">
+
 
 ### List of cuisines from API
 
