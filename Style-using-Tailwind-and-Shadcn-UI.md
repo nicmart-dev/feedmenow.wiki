@@ -1,14 +1,5 @@
 Built on top of [Tailwind CSS](https://tailwindcss.com/docs), our app is fully compatible with shadcn/ui for super fast UI development.
 
-
-# Software design
-
-## User Preferences page
-
-https://github.com/nicmart-dev/feedmenow/wiki/User-Preferences-page
-
-
-
 # Resources & assets
 
 ## Icons
