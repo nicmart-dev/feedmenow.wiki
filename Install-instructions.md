@@ -13,7 +13,7 @@ To install and run the Feed Me Now application, follow these steps in order list
   
  Note: It will say "No visible records" which is fine.  
 
-2. Click "Use this data". This should create your own empty database with the same schema. 
+2. (Optional step if you're a collaborator) Click "Use this data". This should create your own empty database with the same schema. 
 
 3. Navigate back to `server` and in the `.env` variable `AIRTABLE_BASE_ID` with the url part that starts with "app"
 
