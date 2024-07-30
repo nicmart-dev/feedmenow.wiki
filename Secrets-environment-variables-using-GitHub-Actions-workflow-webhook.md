@@ -1,4 +1,7 @@
-We are storing secrets like n8n API key, JWT token, or Gemini API Key using GitHub Actions. A GitHub Actions workflow then sends those to a temporary webhook URL where GitHub collaborator user can read them, and remove from history (URL expires 7 days later as fallback security to limit secrets exposure).
+We are storing secrets like n8n API key, JWT token, or Gemini API Key as GitHub environment secrets. 
+Collaborators of this repository need to be able to retrieve those to develop locally using `localhost`.
+
+To achieve this, a GitHub Actions workflow sends those secrets to a temporary webhook URL where a GitHub collaborator user can read them, and remove from history (URL expires 7 days later as fallback security to limit secrets exposure).
 
 # Using GitHub Actions to store secrets
 ## Create environment
