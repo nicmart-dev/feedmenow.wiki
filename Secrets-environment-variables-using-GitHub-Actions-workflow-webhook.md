@@ -67,7 +67,7 @@ For additional security, it is recommended to upgrade `webhook.site` which then 
 
 1. Go to [workflow](https://github.com/nicmart-dev/feedmenow/actions/workflows/getApiKeys.yml) by clicking on _Run workflow_ button
 2. Navigate to _webhook.site_ URL in the file `gh-workflow-testing/.github/workflows/getApiKeys.yml` on the repo
-3. Open request in the _Search query_ section:
+3. Open POST request in the _Search query_ section:
 
     <img width="412" alt="image" src="https://github.com/user-attachments/assets/b50f6a57-54fb-4abf-8da1-4d7c20084443">
 
