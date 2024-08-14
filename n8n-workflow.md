@@ -1,6 +1,7 @@
-We plan to use [n8n](https://n8n.io/features/) open source workflow automation framework to power the integration to get a recipe from different sources where users keep their fridge or pantry inventory, such as Google Keep.
+We are using [n8n](https://n8n.io/features/) open source workflow automation framework to power the integration to get a recipe from Google Gemini AI. 
+We plan to extend it to integrate with different sources where users keep their fridge or pantry inventory, such as Google Keep.
 
-We will leverage [existing instance](https://github.com/nicmart-dev/linguistnow/wiki/Deploy-app-to-production#install-n8n-docker-container-on-nas) on Synology, living in Docker container at https://n8n.nicmart.synology.me/ and learnings from a [past project](https://github.com/nicmart-dev/linguistnow/wiki/n8n-workflow-integration) 
+We are using [existing instance](https://github.com/nicmart-dev/linguistnow/wiki/n8n-workflow-integration) deployed on Docker container in a local Synology NAS, and building off learnings from that previous project. 
 
 # Project Setup
 
