@@ -1,6 +1,13 @@
 # Sending Information to N8N server
 
-After the User sends their prompt to the server, the prompt gets encrypted with the JWT secret key to be decrypted in the N8N workflow. This ensures that only the server can send eligible information for workflow to process. The API key is written in the header to have the post request authorized on the server.
+After the User sends their prompt to the server, the prompt gets encrypted with the [JWT](https://www.npmjs.com/package/jsonwebtoken) secret key to be decrypted in the N8N workflow. This ensures that only the server can send eligible information for workflow to process. The API key is written in the header to have the post request authorized on the server.
+
+You can generate the JWT secret key, with NodeJS, like this:
+
+```
+node -e "console.log(require('crypto').randomBytes(32).toString('hex'))"
+```
+Source: [This DEV post](https://dev.to/tkirwa/generate-a-random-jwt-secret-key-39j4)
 
 ```
 const token = jwt.sign(
