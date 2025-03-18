@@ -1,1 +1,25 @@
-# Coming Soon
+# Sending Information to N8N server
+
+After the User sends their prompt to the server, the prompt gets encrypted with the JWT secret key to be decrypted in the N8N workflow. This ensures that only the server can send eligible information for workflow to process. The API key is written in the header to have the post request authorized on the server.
+
+```
+const token = jwt.sign(
+    {prompt: ingredients, settings: settings}, 
+    process.env.JWT_KEY, 
+    {expiresIn: "5m",}
+);
+const response = await axios.post(webhookUrl, { token }, {headers: {apiKey: process.env.N8N_API_KEY}});
+```
+
+# Returning Recipe Data to the Client
+
+N8N Workflow generates a JSON object that contains an array of dish objects with all information, and the server then proceeds to attach a 16 character randomly generated id to each dish object as well as the prompt the user input to generate the dishes.
+
+```
+response.data.prompt = ingredients;
+
+response.data.dishes.map((item) => {
+    item["id"] = nanoid(16);
+});
+```
+
