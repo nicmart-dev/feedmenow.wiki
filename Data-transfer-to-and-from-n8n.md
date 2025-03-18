@@ -9,6 +9,7 @@ node -e "console.log(require('crypto').randomBytes(32).toString('hex'))"
 ```
 Source: [This DEV post](https://dev.to/tkirwa/generate-a-random-jwt-secret-key-39j4)
 
+This is the source code that would request N8N workflow to generate the recipes:
 ```
 const token = jwt.sign(
     {prompt: ingredients, settings: settings}, 
