@@ -1,4 +1,29 @@
-# Sending Information to N8N server
+# Sending Data from Client to Server
+
+After the client recognizes the change in UserPreferences, [useMemo](https://www.w3schools.com/react/react_usememo.asp) makes sure that the settings object has certain values flatten from array of objects to array of label strings, for being correctly processed in the N8N workflow. 
+
+```
+const modSettings = useMemo(() => {
+    settings.cuisine = settings.cuisine.flatMap((name) => name.label);
+    settings.diet = settings.diet.flatMap((name) => name.label);
+    settings.notEating = settings.notEating.flatMap((name) => name.label);
+    return settings;
+}, [settings]);
+```
+
+# Working with the returned Data in the Client
+
+When the N8N workflow gets executed successfully and the Server makes it's processing with the data, the Client receives the ready-to-render dishes data and immediately adds the JSON object to the array in localStorage. The localStorage is a simple implementation of storing personal data on the users machine, before the accounts getting implemented.
+
+```
+const existingRecipes = JSON.parse(localStorage.getItem('recipes'));
+existingRecipes.unshift(...response.data);
+localStorage.setItem("recipes", JSON.stringify(existingRecipes));
+```
+
+
+
+# Sending Data from Server to N8N Workflow
 
 After the User sends their prompt to the server, the prompt gets encrypted with the [JWT](https://www.npmjs.com/package/jsonwebtoken) secret key to be decrypted in the N8N workflow. This ensures that only the server can send eligible information for workflow to process. The API key is written in the header to have the post request authorized on the server.
 
@@ -19,7 +44,7 @@ const token = jwt.sign(
 const response = await axios.post(webhookUrl, { token }, {headers: {apiKey: process.env.N8N_API_KEY}});
 ```
 
-# Returning Recipe Data to the Client
+# Returning Recipe Data to the Client from Server
 
 N8N Workflow generates a JSON object that contains an array of dish objects with all information, and the server then proceeds to attach a 16 character randomly generated id to each dish object as well as the prompt the user input to generate the dishes. The package used to generate random short ids is [nanoid](https://www.npmjs.com/package/nanoid).
 
