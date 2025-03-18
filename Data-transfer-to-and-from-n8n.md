@@ -21,7 +21,7 @@ const response = await axios.post(webhookUrl, { token }, {headers: {apiKey: proc
 
 # Returning Recipe Data to the Client
 
-N8N Workflow generates a JSON object that contains an array of dish objects with all information, and the server then proceeds to attach a 16 character randomly generated id to each dish object as well as the prompt the user input to generate the dishes. The package used to generate random short ids is [nanoid](https://www.npmjs.com/package/nanoid)
+N8N Workflow generates a JSON object that contains an array of dish objects with all information, and the server then proceeds to attach a 16 character randomly generated id to each dish object as well as the prompt the user input to generate the dishes. The package used to generate random short ids is [nanoid](https://www.npmjs.com/package/nanoid).
 
 ```
 response.data.prompt = ingredients;
