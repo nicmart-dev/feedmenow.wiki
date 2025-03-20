@@ -1,6 +1,6 @@
 # Sending Data from Client to Server
-
-After the client recognizes the change in UserPreferences, [useMemo](https://www.w3schools.com/react/react_usememo.asp) makes sure that the settings object has certain values flatten from array of objects to array of label strings, for being correctly processed in the N8N workflow. 
+The Home Page has ingredients and settings variable states, which are being sent to the server, when the user submits their recipe prompt. settings variable gets derived to flatten the settings arrays to be simpler understood in the n8n workflow.
+After the client loads the usersettings from localstorage, [useMemo](https://www.w3schools.com/react/react_usememo.asp) hook makes sure that the settings object has certain values flatten from array of objects to array of label strings, for being correctly processed in the N8N workflow. 
 
 ```
 const modSettings = useMemo(() => {
