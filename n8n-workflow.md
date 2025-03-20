@@ -23,7 +23,7 @@ Note: n8n [commits](https://docs.n8n.io/source-control-environments/using/push-p
 * Variable stubs (ID and name)
 * Projects
 
-# System Design
+# N8N Workflow Design
 
 ## The System
 
