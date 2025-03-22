@@ -27,7 +27,8 @@ Note: n8n [commits](https://docs.n8n.io/source-control-environments/using/push-p
 
 ## The System
 
-<img width="900" alt="n8n workflow" src="https://github.com/user-attachments/assets/480afeb2-5cf8-4648-9e60-caec47fd7a87">
+![Screenshot 2025-03-22 001921](https://github.com/user-attachments/assets/70a86254-b9c1-4d2e-8288-14d2f89b994d)
+
 
 The workflow would potentially work with paid Generative AI's and therefore it would be critical to set up authentication in order to prevent others from connecting to the n8n for their personal needs. JWT signed token is passed into the webhook, where both the server and the workflow use the same JWT secret code. Then the decoded prompt that came with the token gets passed to the Gemini API through the POST method and an ugly json string gets returned. The "Set Generated Output to JSON Format" node converts the raw generated text into a string that can be parsed into JSON object.
 
