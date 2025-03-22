@@ -29,7 +29,46 @@ Note: n8n [commits](https://docs.n8n.io/source-control-environments/using/push-p
 
 ![Workflow](https://github.com/user-attachments/assets/70a86254-b9c1-4d2e-8288-14d2f89b994d)
 
-The workflow would potentially work with paid Generative AI's and therefore it would be critical to set up authentication in order to prevent others from connecting to the n8n for their personal needs. JWT signed token is passed into the webhook, where both the server and the workflow use the same JWT secret code. Then the decoded prompt that came with the token gets passed to the Gemini API through the POST method and an ugly json string gets returned. Note that most Generative AI nodes are followed by a Code node to fit the outputs into a JSON object, to be assembled into an even bigger JSON object, to be returned. The entire process is called "Prompt Chaining", which returns more consistent shape of the output, although suffers from making the process expensive.
+The workflow would potentially work with paid Generative AI's and therefore it would be critical to set up authentication in order to prevent others from connecting to the n8n for their personal needs. JWT signed token is passed into the webhook, where both the server and the workflow use the same JWT secret code. Then the decoded prompt that came with the token gets passed to the Gemini API through the POST method and an ugly json string gets returned. Note that most Generative AI nodes are followed by a Code node to fit the outputs into a JSON object, to be assembled into an even bigger JSON object, to be returned. The entire process is called "Prompt Chaining", which returns more consistent shape of the output, although suffers from making the process expensive. Without AI the system would simply not function.
+
+### Converting the Prompt into a Polished List
+
+This is the first part of the workflow and it's responsible for converting the requested prompt of ingredients into a clean and distinguishable list of ingredients
+
+![image](https://github.com/user-attachments/assets/4ef9997e-9c8b-479c-b4d8-7cf5968a76e1)
+
+If the POST request sent has the correct API key then the prompt gets decoded and passed into AI prompt to change it into a list of food items, removing the items that are not food items, checking to throw an error if the generated list is empty, and merged with the user preferences that were also passed to the webhook.
+
+### Generate Names of Dishes
+
+Now that there is a definite list of ingredients the two branching out code nodes from a conditional node generate two types of prompts. One generates a prompt with a list of ingredients and applies all the user settings like Cuisines, Foods to avoid, Diets, number of servings. The other generates a prompt to ask AI to give silly, unrealistic and most importantly, dishes that can't really be made, because this node gets executes when the generative AI decides that the list of food items, taken from the user prompt, shall be empty.
+
+![image](https://github.com/user-attachments/assets/51a35944-38b6-4857-b0a5-df45508cecce)
+
+### Restricting the workload
+
+The next two nodes limit the number of dishes to be used in generating recipes and other information for them, and map the names of dishes to the copies of the ingredients and settings for having the next big section of the workflow, process and generate full recipes content.
+
+![image](https://github.com/user-attachments/assets/4108bd14-fea5-45be-a492-c757a5aff567)
+
+### Making each Dish
+
+This is perhaps the core section of the entire workflow and contains the current tactic to prompt chain the responses in the most optimal way. This method was created to generate small pieces of the bigger picture, which is the recipe object, separately and merge them together. 
+
+![image](https://github.com/user-attachments/assets/047659b6-f503-44e9-9f0d-50160d2dd1db)
+
+"Generate Measured Ingredients" Node takes the available list of of ingredients, if there are no item measurements, and the AI adds the required amount of each ingredient for the specific dish with the specific serving size, all passed from one node. 
+
+"Generate Cooking Instructions" Node takes the new list of ingredients along with the current dish name, the loop is is working with, and generates step by step guide on how to cook that specific dish. 
+
+"Generate Cousine, Serving Size, Cooking Time" Node takes the new list of ingredients along with all other available information and applies the user settings for selected cuisines, serving size, cooking time and returns the string that has 4 elements in the following order [cooking time in minutes, serving size of people, cuisine name, total calories]. The next node converts it into a JSON object that has these 4 keys. 
+
+### Finalizing the Output
+
+After the loop iterates through all the dish names, the following collection of nodes get executes. The workflow checks the condition of the JSON object that has been a collection of the previously merged JSON objects. It checks if the Generative AI has returned any errors along the way and whether any key is null. Then it finally returns the complete recipe JSON object array.
+
+![image](https://github.com/user-attachments/assets/d6cdd033-5601-4dc9-86e5-835a943b1c05)
+
 
 ## Webhook
 
@@ -87,6 +126,8 @@ return rawtext;
 ```
 
 The output becomes an object that contains the array of ingredients, which is easy to work with.
+
+
 
 # Reference
 
