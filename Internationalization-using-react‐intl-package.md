@@ -24,6 +24,7 @@ This document outlines the implementation of internationalization (i18n) using t
 
 - Utilizes React's context API to provide locale data to child components.
 - Allows components throughout the application to access current locale and language messages.
+  - Componment
 
 ## Workflow
 
