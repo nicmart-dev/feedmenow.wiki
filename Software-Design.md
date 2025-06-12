@@ -11,7 +11,7 @@ const modSettings = useMemo(() => {
 }, [settings]);
 ```
 
-# Working with the returned Data in the Client
+# Working with the returned N8N Data in the Client
 
 When the N8N workflow gets executed successfully and the Server makes it's processing with the data, the Client receives the ready-to-render dishes data and immediately adds the JSON object to the array in localStorage. The localStorage is a simple implementation of storing personal data on the users machine, before the accounts getting implemented.
 
@@ -20,8 +20,6 @@ const existingRecipes = JSON.parse(localStorage.getItem('recipes'));
 existingRecipes.unshift(...response.data);
 localStorage.setItem("recipes", JSON.stringify(existingRecipes));
 ```
-
-
 
 # Sending Data from Server to N8N Workflow
 
@@ -55,4 +53,12 @@ response.data.dishes.map((item) => {
     item["id"] = nanoid(16);
 });
 ```
+
+# Receiving User Preferences from Airtable database
+
+Airtable database stores the Tables of user setting values and labels in all supported languages. There are tables for Cooking Time Options, Diet Options, and Intolerance Options. Here is an example of the table for Diet Options.
+
+![image](https://github.com/user-attachments/assets/f926ad75-e612-4ae4-b0ea-f6f9ee9dc092)
+
+The server, during it's start-up stage, connects to read the table data with a read-only access API key and generates a basic json to pass onto the client that requests it through the server API request.
 
